@@ -1,0 +1,20 @@
+{
+  "name": "class_resolver",
+  "package": "class-resolver",
+  "version": "1.0.0",
+  "title": "مكتبة class_resolver للغة APL",
+  "description": "مكتبة class_resolver للغة APL. كلمات عربية للغة APL تلف حزمة class_resolver.",
+  "entry": "class_resolver_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "class-resolver"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "class_resolver"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-class_resolver"
+}
