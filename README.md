@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة class_resolver للغة APL
 
 مكتبة class_resolver للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `class_resolver`.
